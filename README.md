@@ -2,6 +2,12 @@
 
 Ambiente de **homologação** para testar envio de pedidos entre dois dispositivos. Não é a versão de produção.
 
+[![Status](https://img.shields.io/badge/status-homologação-orange)](#limitações)
+[![Backend](https://img.shields.io/badge/backend-Supabase-3ECF8E?logo=supabase&logoColor=white)](#arquivos)
+[![Escopo](https://img.shields.io/badge/ambiente-laboratório-blue)](#publicação)
+
+---
+
 ## Publicação
 Em GitHub → Settings → Pages, configure **Deploy from a branch**, branch **main**, diretório **/(root)**. Aguarde a URL `https://eubruno-coder.github.io/delivery-laboratorio/` ficar disponível.
 
