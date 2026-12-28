@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="DELIVERY LAB — ORDER FLOW · SUPABASE REALTIME" width="100%"></p>
+
 # Delivery — Laboratório de integração
 
 Ambiente de **homologação** para testar envio de pedidos entre dois dispositivos. Não é a versão de produção.
@@ -20,7 +22,31 @@ Ambiente de **homologação** para testar envio de pedidos entre dois dispositiv
 - [V0.4 — configurações de entrega (fase 1)](#v04-configuracoes-de-entrega-fase-1)
 - [V0.4 — pedido de entrega de teste](#v04-pedido-de-entrega-de-teste)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Escopo do laboratório
+
+Ambiente autenticado de homologação para testar fluxo de pedidos e sincronização entre dispositivos. O checkout não é público e a validação manual em dois dispositivos permanece necessária antes de qualquer alegação de prontidão operacional.
+
+**Publicação prevista:** [Delivery — Laboratório](https://eubruno-coder.github.io/delivery-laboratorio/)
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart LR
+  M["Dispositivo móvel · envio"] --> AUTH["Supabase Auth"]
+  D["Computador · painel Kanban"] --> AUTH
+  AUTH --> FN["Edge Function delivery-demo"]
+  FN --> DB["PostgreSQL · validações e RLS"]
+  DB --> RT["Supabase Realtime"]
+  RT --> D
+```
+
+---
+
 
 ## Publicação
 Em GitHub → Settings → Pages, configure **Deploy from a branch**, branch **main**, diretório **/(root)**. Aguarde a URL `https://eubruno-coder.github.io/delivery-laboratorio/` ficar disponível.
