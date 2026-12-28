@@ -8,6 +8,20 @@ Ambiente de **homologação** para testar envio de pedidos entre dois dispositiv
 
 ---
 
+## Navegação
+
+- [Publicação](#publicacao)
+- [Teste](#teste)
+- [Limitações](#limitacoes)
+- [Arquivos](#arquivos)
+- [Gestão de pedidos — V0.2](#gestao-de-pedidos-v02)
+- [Painel V0.3 — Kanban operacional](#painel-v03-kanban-operacional)
+- [Painel V0.3 — cores operacionais](#painel-v03-cores-operacionais)
+- [V0.4 — configurações de entrega (fase 1)](#v04-configuracoes-de-entrega-fase-1)
+- [V0.4 — pedido de entrega de teste](#v04-pedido-de-entrega-de-teste)
+
+---
+
 ## Publicação
 Em GitHub → Settings → Pages, configure **Deploy from a branch**, branch **main**, diretório **/(root)**. Aguarde a URL `https://eubruno-coder.github.io/delivery-laboratorio/` ficar disponível.
 
